@@ -9,3 +9,11 @@ I snagged a copy at a book sale in 2001, I believe, and spent weeks working thro
 ## What I aim to do
 
 In his book, the author, Norman E. Smith, creates two programming languages: **CALC** and **UNTIL**, using C++. My plan is to recreate CALC, at least, using Go, instead of C++. The idea is to refresh my Go knowledge a bit before a large enterprise project. Since I can't work directly on what the project will involve, I needed to find an interesting a slightly challenging project and this is what I settled on.
+
+### CALC
+
+CALC is a simple calculator language, and thus a pretty nice place to start. I'll be building it in the [CALC](./calc/) directory.
+
+### UNTIL
+
+UNTIL is the UNdocumented Threaded Interpretive Language, which looks a bit like Forth, and a natural next step in upping the challenge once CALC is working.

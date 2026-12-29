@@ -25,7 +25,7 @@ CALC supports the concept of *macros*, so it has a number of reserved keywords:
 - if
 - {
 - }
-- func{
+- funct{
 - help
 - exit
 - do_loop
@@ -63,3 +63,28 @@ CALC supports the concept of *macros*, so it has a number of reserved keywords:
 - lit
 - create
 - i
+
+## Macros
+
+CALC supports macros. With them, you can create mini-programs, like:
+
+```forth
+funct{ Hello_World
+." Hello World!"
+}
+```
+
+Or:
+
+```forth
+funct{ 1-to-n        (n --- )
+for
+  i                  ( get loop index )
+  1 +                ( add 1 to it )
+  print              ( print the value )
+next                 ( close the loop )
+cr                   ( carriage return for a new line )
+}                    ( end macro )  
+```
+
+You'd call this macro with: ```10 1-to-n```, I think. But this is going to be a fair bit of work to get going it looks like.
